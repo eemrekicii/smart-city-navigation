@@ -40,7 +40,8 @@ Generate a random city (locations, one-way roads, seed, output file):
 - `src/smartcity/tools`: map generator and benchmark
 - `test/smartcity`: tests
 - `data/riverton.csv`: invented city with 26 locations and 69 one-way roads
-- `docs`: design, UML, test output and measurements
+- `docs/Technical_Report.docx`: the technical report
+- `docs`: also design, UML, a sample session, test output and measurements
 
 ## Map file format
     LOCATION,name
