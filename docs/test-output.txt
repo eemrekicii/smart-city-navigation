@@ -1,0 +1,19 @@
+PASS  heap returns keys in sorted order, also after decreaseKey
+PASS  heap rejects invalid operations
+PASS  own Dijkstra equals algs4 DijkstraSP on 300 random graphs
+PASS  Dijkstra rejects negative weights and unknown vertices
+PASS  Dijkstra takes the shorter detour, BFS the direct road
+PASS  start equals destination: route of 0 km and 0 segments
+PASS  disconnected location and one-way roads: no route
+PASS  routes are recomputed after removing and adding roads
+PASS  names ignore case and spaces, also with a Turkish locale
+PASS  invalid locations and roads are rejected, map unchanged
+PASS  sample city meets the minimum size, New Suburb is unreachable
+PASS  file errors name the line; comments and byte order mark are fine
+PASS  generated city is repeatable and survives save and load
+PASS  on 1000 generated pairs Dijkstra is never longer, BFS never has more roads
+PASS  menu: adding a road opens a route, removing it closes the route
+PASS  menu: wrong input gives a message and the program goes on
+PASS  menu: end of input exits cleanly
+
+17 passed, 0 failed
