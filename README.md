@@ -3,7 +3,7 @@
 Data Structures individual term project (Project 1). A Java console application that stores a city as a
 weighted directed graph, finds the shortest route with Dijkstra's algorithm, and compares it with BFS.
 
-Repository: _add the GitHub link here_
+Repository: https://github.com/eemrekicii/smart-city-navigation
 
 ## Install and run
 You need JDK 17 or newer. `algs4.jar` is included in `lib/`.
