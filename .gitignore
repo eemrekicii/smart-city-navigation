@@ -1,0 +1,5 @@
+out/
+notes/
+*.zip
+.idea/
+*.iml
