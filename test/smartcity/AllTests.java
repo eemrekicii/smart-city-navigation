@@ -6,6 +6,7 @@ public final class AllTests {
     public static void main(String[] args) {
         CoreTests.run();
         CityTests.run();
+        MenuTests.run();
         if (!Check.report()) System.exit(1);
     }
 }
