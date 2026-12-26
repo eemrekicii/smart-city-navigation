@@ -22,3 +22,7 @@
 3. Menu and Dijkstra/BFS comparison
 4. Benchmark on growing maps
 5. README and report material
+
+## Note on HashST
+The brief says `HashST`. The current official `algs4.jar` has no class of that name; the textbook's hash
+table is there as `SeparateChainingHashST`, which this project uses.

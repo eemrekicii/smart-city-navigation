@@ -1,0 +1,69 @@
+# Riverton: an invented city, written by hand for this project.
+# New Suburb has no roads yet, so it demonstrates an unreachable location.
+LOCATION,Central Square
+LOCATION,Train Station
+LOCATION,Bus Terminal
+LOCATION,City Hospital
+LOCATION,University
+LOCATION,Library
+LOCATION,City Hall
+LOCATION,Museum
+LOCATION,Old Town
+LOCATION,Riverside Park
+LOCATION,North Bridge
+LOCATION,South Bridge
+LOCATION,Stadium
+LOCATION,Shopping Mall
+LOCATION,Airport
+LOCATION,Harbour
+LOCATION,Fish Market
+LOCATION,Tech Park
+LOCATION,Science Center
+LOCATION,High School
+LOCATION,Botanic Garden
+LOCATION,Fire Station
+LOCATION,Police Station
+LOCATION,West Gate
+LOCATION,Industrial Zone
+LOCATION,New Suburb
+# Centre
+ROAD,Central Square,City Hall,0.4,TWOWAY
+ROAD,Central Square,Library,0.6,TWOWAY
+ROAD,Central Square,Old Town,0.8,ONEWAY
+ROAD,Old Town,Museum,0.5,ONEWAY
+ROAD,Museum,Central Square,0.7,ONEWAY
+ROAD,City Hall,Police Station,0.5,TWOWAY
+ROAD,Police Station,Fire Station,0.9,TWOWAY
+ROAD,Library,University,1.1,TWOWAY
+ROAD,Central Square,Train Station,1.5,TWOWAY
+ROAD,Train Station,Bus Terminal,0.3,TWOWAY
+ROAD,City Hall,Bus Terminal,1.2,TWOWAY
+# North
+ROAD,University,Science Center,0.8,TWOWAY
+ROAD,Science Center,Tech Park,1.3,TWOWAY
+ROAD,University,High School,1.6,TWOWAY
+ROAD,High School,North Bridge,1.0,TWOWAY
+ROAD,Library,North Bridge,2.9,TWOWAY
+ROAD,North Bridge,Botanic Garden,1.4,TWOWAY
+ROAD,Botanic Garden,Tech Park,2.2,TWOWAY
+ROAD,Tech Park,Airport,4.5,TWOWAY
+# West
+ROAD,Fire Station,City Hospital,1.2,TWOWAY
+ROAD,Police Station,City Hospital,2.6,TWOWAY
+ROAD,City Hospital,West Gate,2.4,TWOWAY
+ROAD,West Gate,Industrial Zone,3.1,TWOWAY
+ROAD,Bus Terminal,West Gate,3.8,TWOWAY
+# South and east
+ROAD,Old Town,Riverside Park,0.9,TWOWAY
+ROAD,Riverside Park,South Bridge,1.1,TWOWAY
+ROAD,South Bridge,Fish Market,1.7,TWOWAY
+ROAD,Fish Market,Harbour,0.6,TWOWAY
+ROAD,Museum,Harbour,4.9,TWOWAY
+ROAD,South Bridge,Stadium,1.9,TWOWAY
+ROAD,Stadium,Shopping Mall,0.8,TWOWAY
+ROAD,Shopping Mall,Train Station,2.7,TWOWAY
+ROAD,Harbour,Industrial Zone,5.2,TWOWAY
+# Ring road: few segments, but long
+ROAD,Central Square,Airport,12.5,TWOWAY
+ROAD,Airport,Harbour,14.0,TWOWAY
+ROAD,Stadium,City Hospital,7.5,TWOWAY
