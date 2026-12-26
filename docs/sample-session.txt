@@ -1,0 +1,156 @@
+=== Smart City Navigation System ===
+Loaded data/riverton.csv: 26 locations, 69 one-way roads.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 4
+From: Airport
+To: City Hospital
+Shortest route:
+  Airport -> Tech Park -> Science Center -> University -> Library -> Central Square -> City Hall -> Police Station -> Fire Station -> City Hospital
+  11.3 km, 9 road segment(s)
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 5
+From: Central Square
+To: Airport
+Dijkstra (smallest distance):
+  Central Square -> Library -> University -> Science Center -> Tech Park -> Airport
+  8.3 km, 5 road segment(s)
+BFS (fewest road segments):
+  Central Square -> Airport
+  12.5 km, 1 road segment(s)
+The BFS route is 4.2 km longer with 4 fewer segment(s): BFS ignores road lengths.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 4
+From: Airport
+To: New Suburb
+Shortest route:
+  No route exists.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 6
+From: Tech Park
+To: New Suburb
+Length in km: 2.5
+Both directions? (y/n): y
+Road added. New routes will use it.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 4
+From: Airport
+To: New Suburb
+Shortest route:
+  Airport -> Tech Park -> New Suburb
+  7.0 km, 2 road segment(s)
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 7
+From: Tech Park
+To: New Suburb
+Both directions? (y/n): y
+Removed 2 one-way road(s).
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 4
+From: Airport
+To: New Suburb
+Shortest route:
+  No route exists.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 3
+Location: University
+  -> High School             1.6 km
+  -> Science Center          0.8 km
+  -> Library                 1.1 km
+3 road(s) leave University.
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 4
+From: Atlantis
+Error: Unknown location: Atlantis
+
+ 1  Load a city map from a file
+ 2  List all locations
+ 3  Show roads leaving a location
+ 4  Find the shortest route
+ 5  Compare Dijkstra and BFS
+ 6  Add a road
+ 7  Remove a road
+ 8  Run the speed test
+ 0  Exit
+Choice: 0
+Goodbye.

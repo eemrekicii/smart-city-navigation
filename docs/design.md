@@ -4,7 +4,7 @@
 
 ## Approaches considered
 - **Rebuild the algs4 graph after a road change (chosen).** Our own ordered table of roads is
-  the source of truth. Simple, and it keeps using `EdgeWeightedDigraph`. A change costs O(V + E).
+  the source of truth. Simple, and it keeps using `EdgeWeightedDigraph`. The rebuild costs O(V + E log E).
 - **Own mutable adjacency structure.** Cheaper removal, but it replaces the required library class.
 
 ## Decisions

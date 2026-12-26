@@ -19,9 +19,11 @@ public class DijkstraShortestPaths {
         if (source < 0 || source >= graph.V()) {
             throw new IllegalArgumentException("No such vertex: " + source);
         }
-        for (DirectedEdge edge : graph.edges()) {
-            if (edge.weight() < 0) {
-                throw new IllegalArgumentException("Dijkstra needs non-negative weights: " + edge);
+        for (int v = 0; v < graph.V(); v++) {       // graph.edges() would copy all edges first
+            for (DirectedEdge edge : graph.adj(v)) {
+                if (edge.weight() < 0) {
+                    throw new IllegalArgumentException("Dijkstra needs non-negative weights: " + edge);
+                }
             }
         }
 

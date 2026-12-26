@@ -3,14 +3,14 @@ openjdk version "25.0.5" 2026-10-20 LTS
 
 Median of 21 runs from different start locations, in milliseconds
         V         E        BFS   Own Dijkstra  algs4 Dijkstra
-     1000      4000      0.045          0.202           0.221
-     2000      8000      0.081          0.327           0.367
-     4000     16000      0.241          0.783           1.018
-     8000     32000      0.434          1.665           2.095
-    16000     64000      1.133          3.789           4.864
-    32000    128000      3.101         12.304          15.576
-    64000    256000      6.723         24.434          29.670
-   128000    512000     14.636         64.438          82.861
+     1000      4000      0.041          0.132           0.194
+     2000      8000      0.093          0.309           0.451
+     4000     16000      0.217          0.690           0.999
+     8000     32000      0.412          1.460           2.047
+    16000     64000      1.079          3.388           5.061
+    32000    128000      2.656          7.086          10.400
+    64000    256000      6.316         18.097          24.855
+   128000    512000     16.898         55.685          78.151
 
 Riverton: 600 reachable pairs, BFS route longer for 329 (54.8%), on average 163.0% longer in those cases
 Generated city (V=200, E=800): 39800 reachable pairs, BFS route longer for 24141 (60.7%), on average 40.8% longer in those cases
